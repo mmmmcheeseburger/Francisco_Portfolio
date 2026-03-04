@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Files | FR Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="banner-wrap">
+        <div class="banner">
+          <img src="LOGO.png" alt="FR Portfolio Banner" />
+        </div>
+      </div>
+
+      <nav class="nav">
+        <div class="nav-inner">
+          <div class="brand-mini">
+            <span class="brand-dot"></span><span>FR Portfolio</span>
+          </div>
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="certs.html">Certs</a>
+            <a href="projects.html">Projects</a>
+            <a href="education.html">Education</a>
+            <a href="files.html">Files</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Files</h1>
+        <p class="small">
+          You can drag & drop files here and it’ll list them (saved in your
+          browser). If you want real downloads on the site, put PDFs/images in
+          <b>assets/files/</b> and add links below.
+        </p>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h2>Quick Upload List (Drag & Drop)</h2>
+
+          <div id="dropzone" class="dropzone">
+            <b>Drop files here</b> or click to choose
+            <div class="small" style="margin-top: 6px">
+              (This doesn’t upload to the internet — it just keeps a list so you
+              stay organized.)
+            </div>
+            <input id="fileInput" type="file" multiple hidden />
+          </div>
+
+          <div
+            style="margin-top: 10px; display: flex; gap: 10px; flex-wrap: wrap"
+          >
+            <button id="clearFiles" class="btn">Clear List</button>
+          </div>
+
+          <div id="fileList" class="file-list"></div>
+        </div>
+
+        <div class="card">
+          <h2>Real Downloads (put files in assets/files/)</h2>
+          <div class="project">
+            <div class="title">Resume</div>
+            <div class="small">Add: assets/files/resume.pdf</div>
+            <div class="small">
+              <b>Link:</b>
+              <a class="btn" href="assets/files/resume.pdf" target="_blank"
+                >Open</a
+              >
+            </div>
+          </div>
+
+          <div style="height: 10px"></div>
+
+          <div class="project">
+            <div class="title">Certifications PDF</div>
+            <div class="small">Add: assets/files/certifications.pdf</div>
+            <div class="small">
+              <b>Link:</b>
+              <a
+                class="btn"
+                href="assets/files/certifications.pdf"
+                target="_blank"
+                >Open</a
+              >
+            </div>
+          </div>
+
+          <hr class="sep" />
+          <p class="small">
+            Want more? Copy one of these blocks and change the file name.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
